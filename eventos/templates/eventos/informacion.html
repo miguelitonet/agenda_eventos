@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block titulo %}
+Información
+{% endblock %}
+
+{% block contenido %}
+  <section class="portada p-5 mb-4">
+    <a href="">{{nombre}}</a>
+    <h3>{{apellido}}</h3>
+    <h1 class="display-5 fw-bold">{{ titulo }}</h1>
+    <p class="lead mb-4">{{ subtitulo }}</p>
+    <a class="btn btn-agenda btn-lg" href="{% url "eventos:informacion" %}">Conoce la agenda</a>
+    <h5 class="p-3">{{motor_db}}</h5>
+  </section>
+{% endblock %}

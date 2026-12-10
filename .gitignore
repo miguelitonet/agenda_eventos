@@ -1,0 +1,24 @@
+# Entorno virtual
+mickey/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*.log
+*$py.class
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# Secretos (los usaremos en la clase 8)
+.env
+*.local
+local_settings.py
+
+db.sqlite3
+db.sqlite3-journal
+# Editor y sistema operativo
+.vscode/
+Thumbs.db
+.DS_Store
